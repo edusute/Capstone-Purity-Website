@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Purity | Protecting What You Drink</title>
+    <link rel="icon" href="Brand_SmallLogo.svg" type="image/svg+xml">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="fixed w-full z-50 top-0 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <a href="#home" class="flex items-center gap-3">
+                <img src="Brand_LargeLogo.svg" alt="Purity Logo" class="h-16">
+                <span class="font-bold text-2xl tracking-tighter text-blue-900 font-orbitron">PURITY</span>
+            </a>
+            <div class="hidden md:flex space-x-8 font-orbitron text-[10px] tracking-[0.2em] font-bold items-center">
+                <a href="#home" class="nav-link">HOME</a>
+                <a href="#about" class="nav-link">MISSION</a>
+                <a href="#data" class="nav-link">TECH</a>
+                <a href="#buy" class="text-blue-600 border border-blue-600 px-5 py-2 rounded-full hover:bg-blue-600 hover:text-white transition duration-300">SHOP</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-16 items-center fade-in-section">
+            <div>
+                <h1 class="text-6xl md:text-8xl font-black text-slate-900 mb-6 leading-[0.9] font-orbitron">
+                    NEVER SECOND <br><span class="text-blue-600">GUESS.</span>
+                </h1>
+                <p class="text-lg text-slate-500 mb-10 max-w-md leading-relaxed">
+                    A standard-sized tall highball glass with an unstandard mission. Purity detects incapacitating agents at the molecular level, instantly.
+                </p>
+                <a href="#buy" style="display: inline-block; text-decoration: none;">
+                    <button class="btn-tech">SECURE YOUR HEALTH</button>
+                </a>
+            </div>
+            
+            <div class="flex justify-center items-center py-10">
+                <div class="glass-container">
+                    <div class="highball-glass">
+                        <div class="rim-light status-danger"></div>
+                        <div class="liquid"></div>
+                        <div class="magnetic-mesh"></div>
+                        <div class="sensor-base"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="bg-slate-900 text-white relative">
+        <div class="max-w-5xl mx-auto px-6 text-center fade-in-section">
+            <h2 class="font-orbitron text-3xl mb-12 tracking-widest text-blue-400 uppercase">The Reality</h2>
+            <p class="text-3xl md:text-4xl font-light mb-16 italic text-slate-300 leading-snug">
+                "I shouldn't have to watch my glass every second just to feel safe."
+            </p>
+            <div class="grid md:grid-cols-2 gap-8 text-left">
+                <div class="p-10 border border-slate-800 rounded-2xl bg-slate-800/50 hover:border-slate-600 transition duration-300">
+                    <h4 class="text-red-500 font-bold font-orbitron mb-4 uppercase text-xs tracking-widest">The Risk</h4>
+                    <p class="text-slate-400 leading-relaxed">Drink spiking is an alarmingly high percentage of incidents worldwide. It is a quiet threat that depends on a split second of distraction. Manual vigilance is never 100% effective, and the constant fear ruins the social experience.</p>
+                </div>
+                <div class="p-10 border border-slate-800 rounded-2xl bg-slate-800/50 hover:border-slate-600 transition duration-300">
+                    <h4 class="text-green-500 font-bold font-orbitron mb-4 uppercase text-xs tracking-widest">The Response</h4>
+                    <p class="text-slate-400 leading-relaxed">Purity creates products that decrease these incidents. By automating safety and detecting contaminants before they are consumed, we give the user a real-time, visual safety check, removing the burden of fear.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="data" class="bg-slate-50">
+        <div class="max-w-7xl mx-auto px-6 fade-in-section">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold font-orbitron mb-4 text-slate-900">The Science of Safety</h2>
+                <p class="text-xl text-slate-500">How the dual-layer system protects you in real-time.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                
+                <div class="bg-white p-10 rounded-3xl border border-slate-200 shadow-xl text-center">
+                    <h3 class="text-sm font-bold font-orbitron text-slate-400 tracking-widest uppercase mb-8">Live Sensor Demo</h3>
+                    
+                    <div class="glass-container mb-8">
+                        <div class="highball-glass" style="height: 320px;">
+                            <div id="demo-rim" class="rim-light"></div>
+                            <div class="liquid" id="demo-liquid"></div>
+                            <div class="magnetic-mesh"></div>
+                            <div class="sensor-base"></div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-6">
+                        <p id="scan-status" class="font-mono text-sm font-bold text-slate-400 tracking-wider">Simulations</p>
+                        <div class="flex justify-center gap-4">
+                            <button onclick="simulateScan('clean')" class="bg-slate-100 hover:bg-emerald-50 text-slate-700 hover:text-emerald-700 border border-slate-200 hover:border-emerald-200 px-6 py-3 rounded-full font-bold text-sm transition duration-300">
+                                Clean Scan
+                            </button>
+                            <button onclick="simulateScan('spiked')" class="bg-red-600 hover:bg-red-700 text-white px-6 py-3 rounded-full font-bold text-sm shadow-lg shadow-red-600/30 transition duration-300">
+                                Spiked Scan
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-12">
+                    <div class="relative pl-8 border-l-2 border-slate-200">
+                        <div class="absolute w-4 h-4 bg-slate-900 rounded-full -left-[9px] top-1"></div>
+                        <h3 class="text-xl font-bold font-orbitron mb-2 text-slate-900">Layer 1: The Intelligence Base</h3>
+                        <p class="text-slate-600 leading-relaxed">
+                            The heavy bottom layer houses a micro-processor and specialized fluid sensor. Utilizing localized spectroscopy, it continuously scans any liquid for typical agents that are used to spike drinks.
+                        </p>
+                    </div>
+                    
+                    <div class="relative pl-8 border-l-2 border-slate-200">
+                        <div class="absolute w-4 h-4 bg-slate-400 rounded-full -left-[9px] top-1"></div>
+                        <h3 class="text-xl font-bold font-orbitron mb-2 text-slate-900">Layer 2: Magnetic Mesh Filter</h3>
+                        <p class="text-slate-600 leading-relaxed">
+                            Sitting directly above the sensor is a physical defense layer. If a threat is detected, this micro-magnetic field helps slow the dispersal of specific reactive agents, buying the user critical time.
+                        </p>
+                    </div>
+
+                    <div class="relative pl-8 border-l-2 border-slate-200">
+                        <div class="absolute w-4 h-4 bg-red-500 rounded-full -left-[9px] top-1 shadow-[0_0_10px_rgba(239,68,68,0.8)]"></div>
+                        <h3 class="text-xl font-bold font-orbitron mb-2 text-slate-900">Visual Alert Ring</h3>
+                        <p class="text-slate-600 leading-relaxed">
+                            When the base detects an anomaly, an immediate signal is sent to the rim of the glass. The intense red LED ring pulses instantly, providing an undeniable visual warning before a sip is taken.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="buy" class="bg-white border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-6 fade-in-section">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold font-orbitron mb-4 text-slate-900">Secure Your Supply</h2>
+                <p class="text-xl text-slate-500 max-w-2xl mx-auto">
+                    Whether you are protecting your home cabinet or outfitting a commercial venue, safety should be standard.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-5xl mx-auto">
+                
+                <div class="p-10 border border-slate-200 rounded-3xl hover:border-blue-500 hover:shadow-2xl transition duration-300 relative bg-slate-50">
+                    <h3 class="text-2xl font-bold font-orbitron text-slate-900 mb-2">Personal Set</h3>
+                    <p class="text-slate-500 mb-6">For home use and personal peace of mind.</p>
+                    <div class="text-4xl font-black text-blue-600 mb-8 font-orbitron">$49<span class="text-lg text-slate-400">.99</span></div>
+                    
+                    <ul class="space-y-4 mb-10 text-slate-600">
+                        <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> 2x Purity Highball Glasses</li>
+                        <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> 1x Inductive Charging Coaster</li>
+                        <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> 1-Year Sensor Warranty</li>
+                    </ul>
+                    <button id="personal-order-btn" class="w-full py-4 bg-slate-900 text-white rounded-full font-bold hover:bg-blue-600 transition duration-300 font-orbitron tracking-widest text-sm">ORDER NOW</button>
+                </div>
+
+                <div class="p-10 border-2 border-blue-600 rounded-3xl shadow-xl relative bg-white">
+                    <div class="absolute top-0 right-8 transform -translate-y-1/2 bg-blue-600 text-white px-4 py-1 rounded-full text-xs font-bold font-orbitron tracking-widest">PARTNERS</div>
+                    <h3 class="text-2xl font-bold font-orbitron text-slate-900 mb-2">Venue Outfitting</h3>
+                    <p class="text-slate-500 mb-6">For bars, restaurants, and nightlife venues.</p>
+                    <div class="text-4xl font-black text-slate-900 mb-8 font-orbitron">Custom Quote</div>
+                    
+                    <ul class="space-y-4 mb-10 text-slate-600">
+                        <li class="flex items-center"><svg class="w-5 h-5 text-blue-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Bulk Glassware Procurement</li>
+                        <li class="flex items-center"><svg class="w-5 h-5 text-blue-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Commercial Charging Stations</li>
+                        <li class="flex items-center"><svg class="w-5 h-5 text-blue-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Staff Safety Training Materials</li>
+                    </ul>
+                    <button id="contact-sales-btn" class="w-full py-4 bg-blue-50 text-blue-700 border border-blue-200 rounded-full font-bold hover:bg-blue-600 hover:text-white transition duration-300 font-orbitron tracking-widest text-sm">CONTACT SALES</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-950 py-8 text-center border-t border-slate-900">
+        <p class="text-slate-600 font-orbitron text-xs tracking-widest">© 2026 PURITY SMART DRINKWARE. ALL RIGHTS RESERVED.</p>
+    </footer>
+
+    <script>
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+
+    <!-- Modal Overlay -->
+    <div id="modal-overlay" class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50">
+        <div id="modal" class="bg-white p-6 rounded-lg w-11/12 max-w-2xl relative max-h-[90vh] overflow-y-auto">
+            <button id="modal-close-x" type="button" class="absolute top-3 right-3 text-gray-500 hover:text-gray-700 text-3xl leading-none w-8 h-8 flex items-center justify-center">&times;</button>
+            <h2 id="modal-title" class="text-2xl font-bold mb-6 pr-8"></h2>
+            <div id="modal-error" class="text-red-600 mb-3 hidden font-semibold text-sm"></div>
+            <form id="modal-form" class="space-y-3">
+                <!-- dynamically generated fields -->
+            </form>
+            <div class="flex justify-end gap-2 mt-6 pt-4 border-t">
+                <button id="modal-close" type="button" class="px-6 py-2 bg-gray-300 rounded hover:bg-gray-400 transition">Close</button>
+                <button id="modal-submit" type="button" class="px-6 py-2 bg-blue-600 text-white rounded hover:bg-blue-700 transition">Submit</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
